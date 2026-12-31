@@ -1,5 +1,0 @@
-<?php
-require 'config.php';
-
-$pdo = new PDO("mysql:host=localhost;dbname=$user;charset=utf8mb4", $user, $pass);
-$pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
