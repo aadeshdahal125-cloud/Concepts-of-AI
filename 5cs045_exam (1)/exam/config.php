@@ -1,0 +1,3 @@
+<?php
+$user = 'your_username';
+$pass = 'your_password';
